@@ -19,6 +19,11 @@ mgmt01-nydia ip: **10.0.5.10/24**
 
 Instructions:
 
+
+***
+
+_**Setting up Pfsense and other things on fw01**_
+
 First configure fw01 in vcenter to be connected to both the WAN and LAN 
 
 ![image](https://github.com/user-attachments/assets/3d2074d5-3695-4f55-b838-772f68b8bc0a)
@@ -44,8 +49,15 @@ LAN -
 - No DHCP6
 - Enter to skip IPv6
 
+Final Setup results:
 
+![image](https://github.com/user-attachments/assets/5d0f5b1e-1337-468b-9a99-1daa0f31d734)
 
+***
+
+Setting up wks01
+
+Change the hostname to wks01-nydia
 
 
 
