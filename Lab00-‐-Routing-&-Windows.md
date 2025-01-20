@@ -212,9 +212,11 @@ it will look like this:
 
 logout and back in with the nydia.lane-adm account
 
-
 ***
 
+Add WKS01 to the domain by changing its DNS server to 10.0.5.5
+
+![image](https://github.com/user-attachments/assets/a4913c8f-ca54-442f-8505-4a5906e98d6d)
 
 
 
