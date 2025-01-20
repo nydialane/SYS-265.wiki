@@ -70,6 +70,23 @@ Add a new local admin user-
 
 ![image](https://github.com/user-attachments/assets/8d3d5893-2c32-468b-84c6-470b9a18b924)
 
+Once created, make the account a member of the WKS01-NYDIA/Administrators by going to groups and adding the account.
+
+![image](https://github.com/user-attachments/assets/68db5ca3-cbd2-40b2-a944-5fbe3fdad6cb)
+
+Sign out and back in as the new account. 
+
+Check that the new hostname is correct:
+
+![image](https://github.com/user-attachments/assets/91bf941f-9b08-41bd-a431-1c9adf33f7ec)
+
+
+Configure the IP Address:
+
+![image](https://github.com/user-attachments/assets/fbfaa0cc-398c-45f6-9641-326f1e6d5d3a)
+
+
+
 
 
 
