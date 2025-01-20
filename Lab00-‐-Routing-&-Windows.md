@@ -23,4 +23,11 @@ First configure fw01 in vcenter to be connected to both the WAN and LAN
 
 ![image](https://github.com/user-attachments/assets/3d2074d5-3695-4f55-b838-772f68b8bc0a)
 
+Assign the WAN and LAN interfaces to the correct ports:
+
+![image](https://github.com/user-attachments/assets/b3a277ff-9e59-4d44-bfed-20a933371b40)
+
+
+
+
 
