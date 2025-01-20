@@ -57,7 +57,19 @@ Final Setup results:
 
 Setting up wks01
 
+
+on center, switch it to the LAN
+
 Change the hostname to wks01-nydia
+
+Add a new local admin user-
+
+- lusrmgr.msc
+- user: nydia.lane-loc
+- password never expires
+
+![image](https://github.com/user-attachments/assets/8d3d5893-2c32-468b-84c6-470b9a18b924)
+
 
 
 
