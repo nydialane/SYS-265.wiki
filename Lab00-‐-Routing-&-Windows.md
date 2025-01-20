@@ -16,3 +16,11 @@ mgmt01-nydia ip: **10.0.5.10/24**
 
 
 ***
+
+Instructions:
+
+First configure fw01 in vcenter to be connected to both the WAN and LAN 
+
+![image](https://github.com/user-attachments/assets/3d2074d5-3695-4f55-b838-772f68b8bc0a)
+
+
