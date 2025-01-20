@@ -146,6 +146,21 @@ double check that you are the Domain Admin account of yourname.local, and NOT th
 
 Configuring mgmt01
 
+once again, make sure it is connected to the LAN adapter on vcenter
+
+configure the IPs:
+
+![image](https://github.com/user-attachments/assets/9a6d0a75-94a6-4e53-904b-3bb1d8981365)
+
+
+add mgmt01 to the domain - 
+- control panel
+- system and security
+- system
+- change settings for the 'computer name, domain, and workgroup settings' tab
+
+![image](https://github.com/user-attachments/assets/cb93d27b-c226-4509-949f-34421f80ee8c)
+
 
 
 
