@@ -161,12 +161,61 @@ add mgmt01 to the domain -
 
 ![image](https://github.com/user-attachments/assets/cb93d27b-c226-4509-949f-34421f80ee8c)
 
+
+***
+
+Server manager things on mgmt01
+
+reboot and login with domain admin: nydia\administrator
+
 Add features on server manager - 
 - click management in the top right
 - add roles and features
 - skip till you get to the features section
 - select the following and move forward:
 ![image](https://github.com/user-attachments/assets/b2f57204-afd3-49d0-bba7-b303c8b86ebf)
+
+once those are installed:
+
+add ad01-nydia to the servers:
+
+![image](https://github.com/user-attachments/assets/aa5e5974-1076-4920-8b4e-f7aa8d9b5413)
+
+Add domain users - 
+- from the tools tab in the top right go to 'Active Directory User and Computers'
+- nydia.local
+- users
+- new
+- create two accounts: nydia.lane & nydia.lane-adm
+ 
+![image](https://github.com/user-attachments/assets/fd9ab4f1-6ab8-4f1a-8f99-0da96f369ae4)
+
+Add nydia.lane-adm to Domain Admin group
+
+![image](https://github.com/user-attachments/assets/e6786e19-c32f-43bf-853d-1bbb8a15ab00)
+
+set up DNS:
+- from the tools tab go to 'DNS'
+- signify that the server is being hosted on ad01-nydia
+- create a reverse lookup zone for 10.0.5.x
+![image](https://github.com/user-attachments/assets/7c9118f0-1307-468b-abb6-286670e93856)
+
+- make A record for fw01
+![image](https://github.com/user-attachments/assets/2eed032d-1c15-44fc-952c-3a848427211b)
+![image](https://github.com/user-attachments/assets/a78be00c-c064-4d1e-a014-28736b80b387)
+
+- manually create new PTR records for ad01 and mgmt01
+
+![image](https://github.com/user-attachments/assets/8283c511-19ef-49ab-b675-eaa01cf6331f)
+
+it will look like this:
+![image](https://github.com/user-attachments/assets/152d4bfa-1d57-4464-a553-0c943be58dc3)
+
+
+logoout and back in with the nydia.lane-adm account
+
+
+***
 
 
 
