@@ -27,6 +27,27 @@ Assign the WAN and LAN interfaces to the correct ports:
 
 ![image](https://github.com/user-attachments/assets/b3a277ff-9e59-4d44-bfed-20a933371b40)
 
+Assign the correct IPs to each interface:
+
+WAN - 
+
+- No DHCP
+- IP Address = 10.0.17.108/24
+- Upstream Gateway = 10.0.17.2
+- No DHCP6
+- Enter to skip IPv6
+
+LAN - 
+- No DHCP
+- LAN IP is 10.0.5.2/24
+- No upstream gateway
+- No DHCP6
+- Enter to skip IPv6
+
+
+
+
+
 
 
 
