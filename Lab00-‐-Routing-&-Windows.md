@@ -110,9 +110,32 @@ test that wks01 can ping the gateway:
 
 Setting up AD01
 
+Connect it to the LAN via vcenter.
+
+Edit the settings using `sconfig` : 
+
+Network Settings
+- IP:  10.0.5.5
+- Netmask: 255.255.255.0
+- Gateway: 10.0.5.2
+- Preferred DNS: 10.0.5.2
+- Computer Name:  ad01-nydia
+- Manual Windows Update
+
+Check that after reboot the `sconfig` settings are correct:
+
+![image](https://github.com/user-attachments/assets/e751c7fa-af31-4cbb-893f-48b3cdb165db)
 
 
+***
 
+Installing AD on Server Core
+
+go into PowerShell by doing `powershell`
+
+run the command -  `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+
+install a forest by running the command - `Install-ADDSForest -DomainName nydia.local`
 
 
 
