@@ -150,8 +150,7 @@ once again, make sure it is connected to the LAN adapter on vcenter
 
 configure the IPs:
 
-![image](https://github.com/user-attachments/assets/9a6d0a75-94a6-4e53-904b-3bb1d8981365)
-
+![image](https://github.com/user-attachments/assets/dce25797-123b-45cf-87e3-e9ad55f90ffe)
 
 add mgmt01 to the domain - 
 - control panel
@@ -161,7 +160,7 @@ add mgmt01 to the domain -
 
 ![image](https://github.com/user-attachments/assets/cb93d27b-c226-4509-949f-34421f80ee8c)
 
-
+Use the username : 
 
 
 
