@@ -17,12 +17,10 @@ mgmt01-nydia ip: **10.0.5.10/24**
 
 ***
 
-Instructions:
+### Instructions:
 
 
-***
-
-_**Setting up Pfsense and other things on fw01**_
+## Setting up Pfsense and other things on fw01
 
 First configure fw01 in vcenter to be connected to both the WAN and LAN 
 
@@ -55,7 +53,7 @@ Final Setup results:
 
 ***
 
-Setting up wks01
+## Setting up wks01
 
 
 on center, switch it to the LAN
@@ -108,7 +106,7 @@ test that wks01 can ping the gateway:
 
 ***
 
-Setting up AD01
+## Setting up AD01
 
 Connect it to the LAN via vcenter.
 
@@ -129,7 +127,7 @@ Check that after reboot the `sconfig` settings are correct:
 
 ***
 
-Installing AD on Server Core
+## Installing AD on Server Core
 
 go into PowerShell by doing `powershell`
 
@@ -144,7 +142,7 @@ double check that you are the Domain Admin account of yourname.local, and NOT th
 
 ***
 
-Configuring mgmt01
+## Configuring mgmt01
 
 once again, make sure it is connected to the LAN adapter on vcenter
 
@@ -164,7 +162,7 @@ add mgmt01 to the domain -
 
 ***
 
-Server manager things on mgmt01
+## Server manager things on mgmt01
 
 reboot and login with domain admin: nydia\administrator
 
@@ -212,7 +210,7 @@ it will look like this:
 ![image](https://github.com/user-attachments/assets/152d4bfa-1d57-4464-a553-0c943be58dc3)
 
 
-logoout and back in with the nydia.lane-adm account
+logout and back in with the nydia.lane-adm account
 
 
 ***
