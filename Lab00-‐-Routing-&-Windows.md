@@ -137,5 +137,16 @@ run the command -  `Install-WindowsFeature AD-Domain-Services -IncludeManagement
 
 install a forest by running the command - `Install-ADDSForest -DomainName nydia.local`
 
+double check that you are the Domain Admin account of yourname.local, and NOT the Local Admin Pre-AD account:
+
+![image](https://github.com/user-attachments/assets/dacb16a0-8d13-403d-babf-3b564d988ec2)
+
+
+***
+
+Configuring mgmt01
+
+
+
 
 
