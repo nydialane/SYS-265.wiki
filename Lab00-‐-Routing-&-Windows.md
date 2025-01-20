@@ -218,6 +218,11 @@ Add WKS01 to the domain by changing its DNS server to 10.0.5.5
 
 ![image](https://github.com/user-attachments/assets/a4913c8f-ca54-442f-8505-4a5906e98d6d)
 
+Add it in the control panel as well:
+
+![image](https://github.com/user-attachments/assets/2f28e0cb-e0cb-41fc-a58f-650296f237b3)
+
+
 
 
 
