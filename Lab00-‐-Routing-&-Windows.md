@@ -157,10 +157,18 @@ add mgmt01 to the domain -
 - system and security
 - system
 - change settings for the 'computer name, domain, and workgroup settings' tab
+- Use the username : NYDIA\Administrator
 
 ![image](https://github.com/user-attachments/assets/cb93d27b-c226-4509-949f-34421f80ee8c)
 
-Use the username : 
+Add features on server manager - 
+- click management in the top right
+- add roles and features
+- skip till you get to the features section
+- select the following and move forward:
+![image](https://github.com/user-attachments/assets/b2f57204-afd3-49d0-bba7-b303c8b86ebf)
+
+
 
 
 
