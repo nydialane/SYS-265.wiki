@@ -85,7 +85,30 @@ Configure the IP Address:
 
 ![image](https://github.com/user-attachments/assets/fbfaa0cc-398c-45f6-9641-326f1e6d5d3a)
 
+Use chrome to go to https://10.0.5.2 and login using the credentials:
 
+admin
+
+pfsense
+
+Configure - 
+
+- hostname:fw01-nydia
+- Domain: nydia.local
+- Primary DNS Server 8.8.8.8
+- Uncheck block RFC1918 Private Networks (Step 4)
+- Set an admin password
+
+![image](https://github.com/user-attachments/assets/e26fa46c-4e8c-48e6-9f2e-8256ec29c177)
+
+test that wks01 can ping the gateway:
+
+![image](https://github.com/user-attachments/assets/69e84ab5-af1b-4f2b-9f9e-3b6830b3a8ac)
+
+
+***
+
+Setting up AD01
 
 
 
