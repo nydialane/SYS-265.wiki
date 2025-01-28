@@ -8,6 +8,8 @@ Goals:
 
 - DNS Names are resolving
 
+- web01 default gateway: **10.0.5.2/24**
+
 
 ***
 
