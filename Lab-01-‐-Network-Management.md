@@ -4,7 +4,7 @@ Goals:
 
 - Hostname: **web01-Name**
 
-           - not in AD
+- not in AD
 
 - DNS Names are resolving
 
