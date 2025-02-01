@@ -1,15 +1,22 @@
-Goals:
+Address Assignments:
 
-- web01 IP - **10.0.5.200/24**
+WAN IP (synonymous with fw interface 1/em0): 10.0.17.108/24
 
-- Hostname: **web01-Name** - not in AD
+LAN IP (synonymous with fw interface 2/em1): 10.0.5.2/24
 
-- not in AD
+Upstream Gateway: 10.0.17.2/24
 
-- DNS Names are resolving
+wks01-nydia IP: 10.0.5.100/24
 
-- web01 default gateway: **10.0.5.2/24**
+wks01/ad01/mgmt01 default gateway: 10.0.5.2/24
 
+ad01-nydia ip: 10.0.5.5/24
+
+mgmt01-nydia ip: 10.0.5.10/24
+
+web01-nydia ip: 10.0.5.200/24
+
+nmon01-nydia ip: 10.0.5.11
 
 ***
 
