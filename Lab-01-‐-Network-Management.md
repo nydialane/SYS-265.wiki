@@ -20,3 +20,11 @@ nmon01-nydia ip: 10.0.5.11
 
 ***
 
+Enable SNMP service via pfsense on wks01 HTTP://10.0.5.2 
+
+if it is not letting you log in then go to fw01 and 'reset webConfigurator password' option 3 
+
+
+
+![image](https://github.com/user-attachments/assets/8388244b-cfdb-4589-9041-4d0c4e8f54fa)
+
