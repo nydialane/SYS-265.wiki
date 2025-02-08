@@ -28,3 +28,31 @@ if it is not letting you log in then go to fw01 and 'reset webConfigurator passw
 
 ![image](https://github.com/user-attachments/assets/8388244b-cfdb-4589-9041-4d0c4e8f54fa)
 
+
+
+Create a user on nmon01 and web01 -
+
+`useradd nydia`
+
+`passed nydia`
+
+`usermod -aG wheel nydia`
+
+
+
+Disabling Root SSH
+
+- Config is in the /etc/ssh/sshd_config file
+
+`vi /etc/ssh/sshd_config`
+
+- Change PermitRootLogin from yes to no
+
+- Restart sshd 
+
+`systemctl restart sshd`
+
+- SSH from mgmt01 
+
+` "ssh rune@nmon01-nydia" or "ssh rune@web01-nydia"`
+
