@@ -54,5 +54,5 @@ Disabling Root SSH
 
 - SSH from mgmt01 
 
-` "ssh rune@nmon01-nydia" or "ssh rune@web01-nydia"`
+` "ssh nydia@nmon01-nydia" or "ssh nydia@web01-nydia"`
 
